@@ -45,3 +45,29 @@ Se modificaron backend/context_store.py, backend/cag.py y backend/assistant.py p
 
 Verificación aplicada:
 Se ejecutó ./scripts/run_base_tests.sh y las pruebas base pasaron correctamente. Luego se ejecutó ./test.sh y las pruebas de validación CAG también pasaron correctamente con resultado OK.
+
+
+
+---
+
+## Prompt 7: Pruebas propias del módulo CAG
+
+Fecha: 12 de junio de 2026
+
+Objetivo del prompt:
+Agregar pruebas propias para validar el funcionamiento del módulo CAG implementado.
+
+Prompt usado:
+"Ahora toca agregar pruebas propias para el módulo CAG."
+
+Resumen de la respuesta recibida:
+La IA propuso una prueba personalizada usando unittest para validar que ContextStore guarda y recupera contexto, y que apply_context agrega el contexto a la respuesta final.
+
+Decisión humana tomada:
+Decidí agregar pruebas propias separadas de las pruebas base y de validación del profesor para evidenciar que la integración CAG fue verificada de forma independiente.
+
+Cambios realizados en el proyecto:
+Se creó el archivo tests/test_cag_custom.py con pruebas para almacenamiento, recuperación y uso de contexto.
+
+Verificación aplicada:
+Se ejecutó python3 -m unittest tests/test_cag_custom.py y las pruebas finalizaron correctamente.
