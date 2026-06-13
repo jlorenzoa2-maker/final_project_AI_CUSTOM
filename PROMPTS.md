@@ -71,3 +71,27 @@ Se creó el archivo tests/test_cag_custom.py con pruebas para almacenamiento, re
 
 Verificación aplicada:
 Se ejecutó python3 -m unittest tests/test_cag_custom.py y las pruebas finalizaron correctamente.
+
+---
+
+## Prompt 8: README final y cierre del Sprint 2
+
+Fecha: 12 de junio de 2026
+
+Objetivo del prompt:
+Actualizar el README final del proyecto y cerrar la documentación del Sprint 2 después de validar la implementación CAG.
+
+Prompt usado:
+"Sigamos con el README final y el cierre del Sprint 2."
+
+Resumen de la respuesta recibida:
+La IA propuso una estructura final para README.md, incluyendo descripción del proyecto, integración CAG, endpoints, pruebas, evidencias, Scrum, artefactos SDD/BDD/TDD y explicación técnica breve. También propuso actualizar el Sprint 2 como completado.
+
+Decisión humana tomada:
+Decidí actualizar la documentación final después de comprobar que las pruebas base, pruebas propias y validación final funcionaban correctamente.
+
+Cambios realizados en el proyecto:
+Se actualizó README.md y docs/scrum/sprint-2.md con el estado final de la implementación y las pruebas ejecutadas.
+
+Verificación aplicada:
+Se verificó previamente que la validación final mostrara resultados OK en pruebas base, pruebas propias y validación CAG.
